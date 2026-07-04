@@ -1,7 +1,12 @@
-* {
+*,
+::before,
+::after {
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
 
 body {
     font-family: "Exo 2", sans-serif;
@@ -915,7 +920,7 @@ img {
 .bottom__footer .payment {
     display: flex;
     align-items: center;
-    gap: 30px;
+    gap: 30px
 }
 
 .payment .payment_option {
